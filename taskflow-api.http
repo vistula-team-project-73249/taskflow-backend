@@ -1,0 +1,17 @@
+### 1. Get all tasks
+GET http://localhost:8080/api/tasks
+
+### 2. Create a new task
+POST http://localhost:8080/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Complete TaskFlow backend",
+  "description": "Build the REST API using Spring Boot",
+  "priority": "HIGH",
+  "status": "IN_PROGRESS",
+  "dueDate": "2026-12-15"
+}
+
+### 3. Get task with ID 1
+GET http://localhost:8080/api/tasks/1
