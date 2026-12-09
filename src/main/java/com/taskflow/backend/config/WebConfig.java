@@ -1,4 +1,3 @@
-
 package com.taskflow.backend.config;
 
 import org.springframework.context.annotation.Bean;
@@ -18,7 +17,8 @@ public class WebConfig {
                 registry.addMapping("/api/**")
                         .allowedOriginPatterns(
                                 "http://localhost:[*]",
-                                "http://127.0.0.1:[*]"
+                                "http://127.0.0.1:[*]",
+                                "https://taskflow-frontend-0bic.netlify.app"
                         )
                         .allowedMethods(
                                 "GET",
